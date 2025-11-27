@@ -1,0 +1,7 @@
+{
+  "name": "Copy of English Coach AI",
+  "description": "Gemini Live APIを使用した、日本人向けのリアルタイム英会話コーチ。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
